@@ -40,4 +40,9 @@ jobs:
       pull-requests: write
     steps:
       - name: Stand in for the eval gate
-        run: echo "Rehearsal fixture — a real gate run would evaluate here."
+        # The real gate polls EvalForge for up to 30 minutes. The sleep buys enough of that
+        # to observe the in-progress branch of the re-eval script deterministically, rather
+        # than racing a no-op step that finishes before the second command is even queued.
+        run: |
+          echo "Rehearsal fixture — a real gate run would evaluate here."
+          sleep 120
