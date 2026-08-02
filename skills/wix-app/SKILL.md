@@ -359,3 +359,7 @@ Stop and report errors if any step fails. Check `.wix/debug.log` on failures.
 ## Documentation
 
 For links to official Wix CLI documentation for all extension types, see [DOCUMENTATION.md](references/DOCUMENTATION.md).
+
+<!-- rehearsal fixture for rh-happy — not for merge -->
+
+<!-- second touch, to get a slow gate run -->
